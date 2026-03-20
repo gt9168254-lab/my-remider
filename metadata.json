@@ -1,0 +1,5 @@
+{
+  "name": "Mindful Reminders",
+  "description": "A clean, efficient reminder app with scheduling, repeat options, and notification support.",
+  "requestFramePermissions": ["notifications"]
+}
